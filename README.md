@@ -1,13 +1,13 @@
 # 👋 Olá, tudo bem?
 
-Meu nome é [Leonardo Prates] e sou um desenvolvedor [do Brasil] 🇧🇷
+Meu nome é Leonardo Prates e sou um desenvolvedor do Brasil 🇧🇷
 
 ---
 
 ## 📘 Sobre mim
 
-✨ Nasci em [2008]
-📚 Atualmente faço o curso de [Desenvolvimento de Sistemas] na [Etec]  
+✨ Nasci em 2008
+📚 Atualmente faço o curso de Desenvolvimento de Sistemas na Etec  
 🎯 Objetivo: Ser um programador de sucesso  
 🎵 Curiosidade: Eu gosto de jogos
 
